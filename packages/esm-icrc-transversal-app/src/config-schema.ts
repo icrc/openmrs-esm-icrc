@@ -1,6 +1,29 @@
 import { ConfigSchema, Type } from '@openmrs/esm-framework';
 
 export const transversalAppSchema: ConfigSchema = {
+  dataImport: {
+    uploadConcurrency: {
+      _type: Type.Number,
+      _default: 4,
+      _description: 'Data import widget: how many records are sent to the server at the same time.',
+    },
+    maxFileSizeMb: {
+      _type: Type.Number,
+      _default: 64,
+      _description: 'Data import widget: the largest export file that is opened, in megabytes.',
+    },
+    requiredPrivilege: {
+      _type: Type.String,
+      _default: '',
+      _description: 'Data import widget: the privilege a user needs to use it. Empty: every user.',
+    },
+    rememberFile: {
+      _type: Type.Boolean,
+      _default: true,
+      _description:
+        'Data import widget: keep the export file (still sealed with its PIN, which is never kept) in this browser, so the page can be reloaded without choosing it again.',
+    },
+  },
   title: {
     _type: Type.String,
     _description: 'Title of the widget.',

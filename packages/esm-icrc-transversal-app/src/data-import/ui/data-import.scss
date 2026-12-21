@@ -1,0 +1,156 @@
+@use '@carbon/layout';
+@use '@carbon/type';
+@use '@carbon/colors';
+@use '@openmrs/esm-styleguide/src/vars' as *;
+
+.container {
+  padding: layout.$spacing-05 layout.$spacing-06;
+  display: flex;
+  flex-direction: column;
+  gap: layout.$spacing-05;
+}
+
+.title {
+  @include type.type-style('heading-compact-01');
+  margin: 0 layout.$spacing-03;
+}
+
+/* The box every widget of the home page sits in (see the reports and to-do widgets). */
+.widget {
+  border: 1px solid $ui-03;
+  width: 100%;
+  margin: 10px auto;
+  max-width: 95vw;
+  background-color: $ui-background;
+}
+
+.subtitle {
+  @include type.type-style('body-compact-01');
+  color: colors.$gray-70;
+  margin-left: layout.$spacing-03;
+}
+
+.type {
+  @include type.type-style('label-01');
+  color: colors.$gray-60;
+  margin-left: layout.$spacing-03;
+}
+
+.count {
+  @include type.type-style('label-01');
+  margin-left: layout.$spacing-03;
+  color: colors.$gray-60;
+}
+
+.grow {
+  flex: 1;
+}
+
+.spacer {
+  display: inline-block;
+  width: layout.$spacing-07;
+}
+
+.summary {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: layout.$spacing-05;
+  padding: layout.$spacing-04;
+  background: colors.$gray-10;
+}
+
+.toolbar {
+  display: flex;
+  flex-wrap: wrap;
+  gap: layout.$spacing-03;
+  align-items: flex-end;
+}
+
+.group {
+  border: 1px solid colors.$gray-20;
+  margin-bottom: layout.$spacing-03;
+}
+
+.groupHeader {
+  display: flex;
+  align-items: center;
+  gap: layout.$spacing-03;
+  padding: layout.$spacing-02 layout.$spacing-03;
+  background: colors.$gray-10;
+}
+
+.row {
+  display: flex;
+  align-items: center;
+  gap: layout.$spacing-02;
+  padding: layout.$spacing-01 layout.$spacing-03;
+  border-top: 1px solid colors.$gray-20;
+}
+
+.progress {
+  @include type.type-style('label-01');
+}
+
+.error {
+  @include type.type-style('label-01');
+  color: colors.$red-60;
+  padding: 0 layout.$spacing-05 layout.$spacing-02;
+}
+
+.errorText {
+  color: colors.$red-60;
+}
+
+.dropzone {
+  max-width: 40rem;
+}
+
+.failures {
+  border-left: 3px solid colors.$red-60;
+  background: colors.$red-10;
+  padding: layout.$spacing-04 layout.$spacing-05;
+}
+
+.failuresTitle {
+  display: flex;
+  align-items: center;
+  gap: layout.$spacing-03;
+  color: colors.$red-60;
+}
+
+.failuresList {
+  margin: layout.$spacing-03 0;
+  padding-left: layout.$spacing-05;
+  list-style: disc;
+}
+
+/* Carbon's form item grows to fill its row: held in this box, the checkbox stays as wide as it is. */
+.checkbox {
+  display: inline-flex;
+  flex: 0 0 auto;
+}
+
+.providerLine {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: layout.$spacing-04 layout.$spacing-06;
+  padding: layout.$spacing-04 layout.$spacing-05;
+  background: colors.$gray-10;
+  border-left: 3px solid colors.$gray-40;
+}
+
+.providerText {
+  display: flex;
+  flex: 1 1 24rem;
+  flex-direction: column;
+  gap: layout.$spacing-02;
+}
+
+.providerActions {
+  display: flex;
+  flex: 0 0 auto;
+  flex-wrap: wrap;
+  gap: layout.$spacing-03;
+}

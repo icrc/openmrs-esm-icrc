@@ -42,6 +42,16 @@
       "slot": "homepage-widgets-slot"
     },
     {
+      "name": "data-import-widget",
+      "component": "dataImportWidget",
+      "slot": "homepage-widgets-slot",
+      "meta": {
+        "fullWidth": true
+      },
+      "online": true,
+      "offline": false
+    },
+    {
       "name": "location-tag",
       "component": "locationTag",
       "slot": "patient-banner-tags-slot"

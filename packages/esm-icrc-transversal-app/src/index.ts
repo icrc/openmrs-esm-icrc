@@ -62,3 +62,8 @@ export const icrcSecondaryFormsActionButton = getAsyncLifecycle(
   () => import('./form-launcher/secondary-forms-action-button.component'),
   options,
 );
+
+export const dataImportWidget = getAsyncLifecycle(() => import('./data-import/data-import.component'), {
+  featureName: 'data-import',
+  moduleName,
+});

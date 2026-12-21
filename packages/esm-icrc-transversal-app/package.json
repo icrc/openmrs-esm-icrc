@@ -32,6 +32,8 @@
   },
   "dependencies": {
     "@carbon/react": "^1.83.0",
+    "@noble/ciphers": "^2.5.0",
+    "@noble/hashes": "^2.5.1",
     "d3": "^7.0.3",
     "lodash-es": "^4.17.21"
   },
